@@ -8,7 +8,7 @@ public class Main {
     public static void main(String[] args) {
         // System.out.println(Task.TaskStatus.DOING);
         taskList.add(new Task("掃除"));
-        taskList.add(new Task("振込", Instant.parse("2007-12-03T10:15:30.00Z")));
+        taskList.add(new Task("振込", Instant.now().plusSeconds(60*60*24)));
         taskList.add(new Task("洗濯"));
 
         System.out.println(getAllTaskString(taskList));

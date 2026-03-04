@@ -1,0 +1,6 @@
+# classファイルを対象外に
+*.class
+
+# logファイルを対象外に
+/logs
+/logs/*
